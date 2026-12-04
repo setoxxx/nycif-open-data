@@ -1,16 +1,16 @@
 {
   "boundary": "borough",
   "counts": {
-    "BK": 7020917,
-    "BX": 4949751,
-    "MN": 4706170,
-    "QN": 5608977,
-    "SI": 975706
+    "BK": 7028604,
+    "BX": 4955224,
+    "MN": 4711580,
+    "QN": 5614381,
+    "SI": 976594
   },
   "dataset_id": "erm2-nwe9",
   "dataset_name": "311 Service Requests",
   "dataset_slug": "311_service_requests",
-  "generated_at": "2026-12-03T09:38:18+00:00",
+  "generated_at": "2026-12-04T09:30:08+00:00",
   "period": "all",
   "raw_values": {
     "BK": "BROOKLYN",
@@ -21,5 +21,5 @@
   },
   "schema_version": 1,
   "source_query": "https://data.cityofnewyork.us/resource/erm2-nwe9.json?%24select=borough%2C+count%28%2A%29+as+count&%24group=borough&%24order=count+DESC&%24limit=50000",
-  "total_count": 23261521
+  "total_count": 23286383
 }
